@@ -1,0 +1,17 @@
+{
+  "$schema": "https://code.claude.com/schemas/plugin.json",
+  "name": "rais-rass-mcp",
+  "version": "0.1.0",
+  "description": "Read-only access to the RASS Data Warehouse (projects, subawards, deliverables, sponsors, COI, IRB, protocols, NFAs, departments, contacts) through the RASS MCP server. Pilot: each user needs a personal token from RAIS and the RAIS VPN.",
+  "author": "Cornell RAIS",
+  "homepage": "https://github.com/raisdev/skills-hub",
+  "userConfig": {
+    "rass_token": {
+      "type": "string",
+      "title": "RASS MCP token",
+      "description": "Your personal token from RAIS. Shown once when issued; you must also be on the RAIS VPN.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

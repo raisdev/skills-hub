@@ -1,0 +1,9 @@
+{
+  "rass": {
+    "type": "http",
+    "url": "https://rass-mcp.rais.cucloud.net/mcp",
+    "headers": {
+      "Authorization": "Bearer ${user_config.rass_token}"
+    }
+  }
+}
