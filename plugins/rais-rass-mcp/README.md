@@ -7,16 +7,13 @@ Lets Claude answer questions from the RASS Data Warehouse: list and filter recor
 ## What is inside
 
 - Skill `rass-warehouse`: when to use the RASS tools, how to pick a resource, how to keep answers honest about stale data and row limits.
-- Connector `rass` (`.mcp.json`): the RASS MCP server. It sends your personal token from the `RASS_MCP_TOKEN` environment variable. No token is stored in this plugin.
+- Connector `rass` (`.mcp.json`): the RASS MCP server. It sends your personal token, which you enter when you enable the plugin (`userConfig`). No token is stored in this plugin.
 
 ## Setup (pilot users)
 
 1. Get your personal token from RAIS. It is shown once; keep it private.
 2. Be on the RAIS VPN. The server is not reachable from outside it.
-3. Set `RASS_MCP_TOKEN` to your token for your user account, then fully quit and reopen Claude Desktop.
-   - Windows: `setx RASS_MCP_TOKEN "<token>"` in a terminal.
-   - macOS: `launchctl setenv RASS_MCP_TOKEN "<token>"`, then reopen Claude Desktop.
-4. Install the plugin from Settings, Plugins, Organization, RAIS Skills Hub.
+3. Install the plugin from Settings, Plugins, Organization, RAIS Skills Hub. When it asks for the **RASS MCP token**, paste your token. It is stored in secure storage, not in a file.
 
 ## Caveats
 
