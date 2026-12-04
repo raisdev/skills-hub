@@ -90,6 +90,22 @@
         "contract-review",
         "rais"
       ]
+    },
+    {
+      "name": "rais-rass-mcp",
+      "source": "./plugins/rais-rass-mcp",
+      "description": "Read-only access to the RASS Data Warehouse (projects, subawards, deliverables, sponsors, COI, IRB and more) through the RASS MCP server. Pilot: needs a personal token from RAIS and the RAIS VPN.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Cornell RAIS"
+      },
+      "category": "research-administration",
+      "tags": [
+        "rass",
+        "data-warehouse",
+        "mcp",
+        "rais"
+      ]
     }
   ]
 }
